@@ -179,7 +179,7 @@ export default function Home() {
           </section>
 
           <footer className={styles.footer} data-reveal>
-            <span>Updated October 20, 2026</span>
+            <span>Updated December 18, 2026</span>
             <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
           </footer>
         </main>

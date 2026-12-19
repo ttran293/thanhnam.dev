@@ -23,6 +23,24 @@ export const filterLabels: Record<Filter, string> = {
 
 export const showcaseItems: ShowcaseItem[] = [
   {
+    id: "playing-card-game-cs672-group-project",
+    name: "Playing Card Detection and Game Classification",
+    meta: "Computer vision and card game recognition",
+    tag: "School Project",
+    filter: "school",
+    createdAt: "2026-12-17",
+    externalUrl: "https://github.com/ttran293/playing-card-game-cs672-group-project",
+  },
+  {
+    id: "garage-pinpad-attack-cs687",
+    name: "Garage Keypad Acoustic Side-Channel Attack",
+    meta: "Machine learning and acoustic side-channel analysis",
+    tag: "Research Projects",
+    filter: "research",
+    createdAt: "2026-12-17",
+    externalUrl: "https://github.com/ttran293/garage-pinpad-attack-cs687",
+  },
+  {
     id: "jellys-lab",
     name: "Jelly's Lab",
     meta: "Recipe notebook with printable cards and a 3D preview",
